@@ -1,0 +1,6 @@
+* {
+  @apply transition duration-200;
+}
+body {
+  @apply font-sans bg-gray-50;
+}
